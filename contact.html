@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact APNA HEALTH SOLUTIONS for medical insurance claim assistance">
+    <title>Contact Us - APNA HEALTH SOLUTIONS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="logo.png" alt="APNA HEALTH SOLUTIONS Logo">
+                </div>
+                <div class="logo-text">
+                    <h1>APNA HEALTH SOLUTIONS</h1>
+                    <p>Your Trusted Healthcare Partner</p>
+                </div>
+            </div>
+            <div class="mobile-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="services-hero">
+        <h2>Contact Us</h2>
+        <p>Get in touch with our team for expert insurance claim assistance</p>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📧</div>
+                        <div class="contact-item-text">
+                            <h4>Email Address</h4>
+                            <p>apnahealthsolutions@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div class="contact-item-text">
+                            <h4>Phone Number</h4>
+                            <p>9000441184 (Main Office)</p>
+                            <p>9000441184 (Support)</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div class="contact-item-text">
+                            <h4>Office Address</h4>
+                            <p>APNA HEALTH SOLUTIONS</p>
+                            <p>Hyderabad, Telangana</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕐</div>
+                        <div class="contact-item-text">
+                            <h4>Business Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 7:00 PM</p>
+                            <p>Sunday: 10:00 AM - 4:00 PM</p>
+                            <p>24/7 Emergency Support Available</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Send Us A Message</h3>
+                    <div class="success-message" id="successMessage">
+                        Thank you for contacting us! We'll get back to you shortly.
+                    </div>
+                    <form id="contactForm" onsubmit="return handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError">Please enter your name</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError">Please enter a valid email</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="error-message" id="phoneError">Please enter your phone number</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Required *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="claim">Insurance Claim Assistance</option>
+                                <option value="hospital">Hospital Coordination</option>
+                                <option value="documentation">Documentation Support</option>
+                                <option value="tracking">Claim Tracking</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="error-message" id="serviceError">Please select a service</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required></textarea>
+                            <span class="error-message" id="messageError">Please enter your message</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <p style="font-size: 18px; font-weight: 500;">📍 Google Maps Location</p>
+                <p style="font-size: 14px; margin-top: 10px;">Hyderabad, Telangana</p>
+                <p style="font-size: 12px; margin-top: 5px; color: #999;">(Insert Google Maps embed code here)</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>APNA HEALTH SOLUTIONS</h3>
+                <p>Your trusted partner in medical insurance claim assistance. We help patients and hospitals navigate the complex world of healthcare insurance with ease and efficiency.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul>
+                    <li><a href="services.html">Insurance Claim Assistance</a></li>
+                    <li><a href="services.html">Hospital Coordination</a></li>
+                    <li><a href="services.html">Documentation Support</a></li>
+                    <li><a href="services.html">Claim Tracking</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>📧 apnahealthsolutions@gmail.com</li>
+                    <li>📞 9000441184</li>
